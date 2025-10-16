@@ -1,2 +1,44 @@
-__pycache__
-pytorch
+
+# === Python ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+
+# === 환경, 로그, 캐시 ===
+venv/
+.venv/
+.env/
+*.log
+
+# === 데이터 및 결과물 ===
+data/
+runs/
+eval/
+logs/
+checkpoints/
+models/
+before_auto/
+pytorch/
+
+# === 대용량 파일 ===
+*.pth
+*.pt
+*.zip
+*.tar
+*.mp4
+*.avi
+*.png
+*.jpg
+*.jpeg
+*.bmp
+*.csv
+*.npy
+*.npz
+
+# === IDE / 시스템 ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
